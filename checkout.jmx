@@ -1,0 +1,105 @@
+<HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Checkout POST" enabled="true">
+  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+    <collectionProp name="Arguments.arguments">
+      <elementProp name="ic_formbuilder_redirect" elementType="HTTPArgument">
+        <stringProp name="Argument.name">ic_formbuilder_redirect</stringProp>
+        <stringProp name="Argument.value">http://localhost/thank-you</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="cart_content" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_content</stringProp>
+        <stringProp name="Argument.value">{&quot;121__&quot;:1,&quot;115__&quot;:1}</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="product_price_121__" elementType="HTTPArgument">
+        <stringProp name="Argument.name">product_price_121__</stringProp>
+        <stringProp name="Argument.value">420.00</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="product_price_115__" elementType="HTTPArgument">
+        <stringProp name="Argument.name">product_price_115__</stringProp>
+        <stringProp name="Argument.value">75.00</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="total_net" elementType="HTTPArgument">
+        <stringProp name="Argument.name">total_net</stringProp>
+        <stringProp name="Argument.value">495.00</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="trans_id" elementType="HTTPArgument">
+        <stringProp name="Argument.name">trans_id</stringProp>
+        <stringProp name="Argument.value">17559673136335</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="shipping" elementType="HTTPArgument">
+        <stringProp name="Argument.name">shipping</stringProp>
+        <stringProp name="Argument.value">order</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <!-- Billing Info -->
+      <elementProp name="cart_name" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_name</stringProp>
+        <stringProp name="Argument.value">FILL NAME</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_address" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_address</stringProp>
+        <stringProp name="Argument.value">FILL ADDRESS</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_postal" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_postal</stringProp>
+        <stringProp name="Argument.value">FILL POSTAL CODE</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_city" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_city</stringProp>
+        <stringProp name="Argument.value">FILL CITY</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_country" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_country</stringProp>
+        <stringProp name="Argument.value">GB</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_state" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_state</stringProp>
+        <stringProp name="Argument.value">GB_B7</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_phone" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_phone</stringProp>
+        <stringProp name="Argument.value">FILL PHONE</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+      <elementProp name="cart_email" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_email</stringProp>
+        <stringProp name="Argument.value">FILLEMAIL@GMAIL.COM</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+
+      <elementProp name="cart_submit" elementType="HTTPArgument">
+        <stringProp name="Argument.name">cart_submit</stringProp>
+        <stringProp name="Argument.value">Place Order</stringProp>
+        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+      </elementProp>
+    </collectionProp>
+  </elementProp>
+
+  <stringProp name="HTTPSampler.domain">localhost</stringProp>
+  <stringProp name="HTTPSampler.port">80</stringProp>
+  <stringProp name="HTTPSampler.protocol">http</stringProp>
+  <stringProp name="HTTPSampler.path">/checkout</stringProp>
+  <stringProp name="HTTPSampler.method">POST</stringProp>
+  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+  <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+  <boolProp name="HTTPSampler.DO_MULTIPART_POST">true</boolProp>
+</HTTPSamplerProxy>
