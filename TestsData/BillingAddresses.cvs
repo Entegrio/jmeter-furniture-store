@@ -1,17 +1,17 @@
 fullName,address,postalCode,city,country,state,phone,email
 John Smith,742 Evergreen Terrace,10001,New York,US,NY,+1-212-555-1234,john.smith@example.com
 John Müller,Hauptstrasse 45,10115,Berlin,DE,,+49-30-1234567,john.mueller@example.de
-Isabella Rossi,Via Roma 12,00184,Rome,IT,,+39-06-9876543,isabella.rossi@example.it
+Isabella Rossi,Via Roma 12,00184,Rome,IT,Roma,+39-06-9876543,isabella.rossi@example.it
 Pierre Dubois,10 Rue de Rivoli,75001,Paris,FR,,+33-1-44556677,pierre.dubois@example.fr
 Maria Papadopoulos,25 Ermou Street,10563,Athens,GR,,+30-21-22446688,maria.papadopoulos@example.gr
-Ali Demir,Istiklal Cd. No:50,34430,Istanbul,TR,,+90-212-3344556,ali.demir@example.tr
+Ali Demir,Istiklal Cd. No:50,34430,Istanbul,TR,Istanbul,+90-212-3344556,ali.demir@example.tr
 Sofia Novak,Karlovo náměstí 14,12000,Prague,CZ,,+420-2-23456789,sofia.novak@example.cz
-Lucas Silva,Avenida Paulista 1500,01310-200,São Paulo,BR,,+55-11-99887766,lucas.silva@example.br
-Hiroshi Tanaka,3-5-2 Shinjuku,160-0022,Tokyo,JP,,+81-3-33445566,hiroshi.tanaka@example.jp
+Lucas Silva,Avenida Paulista 1500,01310-200,São Paulo,BR,São Paulo,+55-11-99887766,lucas.silva@example.br
+Hiroshi Tanaka,3-5-2 Shinjuku,160-0022,Tokyo,JP,Tōkyō,+81-3-33445566,hiroshi.tanaka@example.jp
 Emma Johnson,221B Baker Street,NW1 6XE,London,UK,Kent,+44-20-71234567,emma.johnson@example.uk
-Carlos García,Calle Mayor 22,28013,Madrid,ES,,+34-91-5566778,carlos.garcia@example.es
-Michael O'Connor,14 Grafton Street,D02 Y006,Dublin,IE,,+353-1-2345678,michael.oconnor@example.ie
+Carlos García,Calle Mayor 22,28013,Madrid,ES,Madrid,+34-91-5566778,carlos.garcia@example.es
+Michael O'Connor,14 Grafton Street,D02 Y006,Dublin,IE,Dublin,+353-1-2345678,michael.oconnor@example.ie
 Anders Svensson,Drottninggatan 100,111 60,Stockholm,SE,,+46-8-55667788,anders.svensson@example.se
 Katarzyna Kowalska,Ul. Marszałkowska 15,00-624,Warsaw,PL,,+48-22-8765432,katarzyna.kowalska@example.pl
-Mateo Fernández,Avenida Libertador 1234,C1425,Buenos Aires,AR,,+54-11-44556677,mateo.fernandez@example.ar
+Mateo Fernández,Avenida Libertador 1234,C1425,Buenos Aires,AR,Buenos Aires,+54-11-44556677,mateo.fernandez@example.ar
 Chloe Tremblay,123 Rue Sainte-Catherine,H2X 1Z6,Montreal,CA,Quebec,+1-514-9876543,chloe.tremblay@example.ca

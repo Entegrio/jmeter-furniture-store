@@ -31,7 +31,7 @@ REM Set the duration of the test.
 set JDURATION=-Jduration=1300
 
 REM Set the sartup time before the test.
-set JSTARTUP=-Jstartup=500
+set JSTARTUP=-Jstartup=30
 
 REM --- Step 2: SCRIPT LOGIC (No changes needed below this line) ---
 

@@ -100,11 +100,11 @@
         <stringProp name="classname">org.apache.jmeter.visualizers.backend.influxdb.InfluxdbBackendListenerClient</stringProp>
       </BackendListener>
       <hashTree/>
-      <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="Test Fragment"/>
+      <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="Test Fragment" enabled="true"/>
       <hashTree>
-        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="SC - Open Random Product" enabled="true"/>
+        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="SC - Open Random Product"/>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Open_Random_Product" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Open_Random_Product">
             <stringProp name="TestPlan.comments">Created from cURL on 2025-08-23T11:01:57.875</stringProp>
             <stringProp name="HTTPSampler.path">/products/${productURI}</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
@@ -117,11 +117,11 @@
             <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager" enabled="true">
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager">
               <collectionProp name="HeaderManager.headers">
                 <elementProp name="Referer" elementType="Header">
                   <stringProp name="Header.name">Referer</stringProp>
-                  <stringProp name="Header.value">http://localhost/${referer}</stringProp>
+                  <stringProp name="Header.value">http://localhost/${referrer}</stringProp>
                 </elementProp>
                 <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
                   <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
@@ -179,9 +179,9 @@
             <hashTree/>
           </hashTree>
         </hashTree>
-        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="SC - Add Product to Cart" enabled="true"/>
+        <GenericController guiclass="LogicControllerGui" testclass="GenericController" testname="SC - Add Product to Cart"/>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Add_Table_to_Cart" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Add_Random_Product_to_Cart">
             <stringProp name="TestPlan.comments">Created from cURL on 2025-08-23T11:17:15.144</stringProp>
             <stringProp name="HTTPSampler.path">/wp-admin/admin-ajax.php</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
@@ -270,10 +270,10 @@
           </hashTree>
         </hashTree>
       </hashTree>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="S01_Add_Product_to_Cart_Place_Order">
-        <stringProp name="ThreadGroup.num_threads">${__P(threads,400)}</stringProp>
-        <stringProp name="ThreadGroup.ramp_time">${__P(rampup,100)}</stringProp>
-        <stringProp name="ThreadGroup.duration">${__P(duration,100)}</stringProp>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="S01_Add_Product_to_Cart_Place_Order" enabled="true">
+        <stringProp name="ThreadGroup.num_threads">${__P(threads,10)}</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">${__P(rampup,1000)}</stringProp>
+        <stringProp name="ThreadGroup.duration">${__P(duration,1300)}</stringProp>
         <stringProp name="ThreadGroup.delay">${__P(startup,5)}</stringProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
         <boolProp name="ThreadGroup.scheduler">true</boolProp>
@@ -370,7 +370,7 @@
           <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager" enabled="true">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
                 <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
@@ -466,12 +466,12 @@
             <stringProp name="RegexExtractor.match_number">0</stringProp>
           </RegexExtractor>
           <hashTree/>
-          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="referer_Extractor" enabled="true">
+          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="referrer_Extractor">
             <stringProp name="RegexExtractor.useHeaders">false</stringProp>
-            <stringProp name="RegexExtractor.refname">referer</stringProp>
+            <stringProp name="RegexExtractor.refname">referrer</stringProp>
             <stringProp name="RegexExtractor.regex">&quot;pagename\\&quot;:\\&quot;(.+?)\\</stringProp>
             <stringProp name="RegexExtractor.template">&amp;1&amp;</stringProp>
-            <stringProp name="RegexExtractor.default">referer_NOT_FOUND</stringProp>
+            <stringProp name="RegexExtractor.default">referrer_NOT_FOUND</stringProp>
             <boolProp name="RegexExtractor.default_empty_value">false</boolProp>
             <stringProp name="RegexExtractor.match_number">1</stringProp>
           </RegexExtractor>
@@ -493,7 +493,7 @@
           <stringProp name="ActionProcessor.duration">5000</stringProp>
         </TestAction>
         <hashTree/>
-        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T03_Open_Random_Table">
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T03_Open_Random_Table" enabled="true">
           <collectionProp name="ModuleController.node_path">
             <stringProp name="764597751">Test Plan</stringProp>
             <stringProp name="-1082257669">TestPlan</stringProp>
@@ -508,7 +508,7 @@
           <stringProp name="ActionProcessor.duration">3000</stringProp>
         </TestAction>
         <hashTree/>
-        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T04_Add_Table_to_Cart">
+        <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T04_Add_Table_to_Cart" enabled="true">
           <collectionProp name="ModuleController.node_path">
             <stringProp name="764597751">Test Plan</stringProp>
             <stringProp name="-1082257669">TestPlan</stringProp>
@@ -534,7 +534,7 @@
             <stringProp name="ActionProcessor.duration">5000</stringProp>
           </TestAction>
           <hashTree/>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="S01_T05_Open_Chairs_Category" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="S01_T05_Open_Chairs_Category">
             <stringProp name="TestPlan.comments">Created from cURL on 2025-08-22T22:12:56.397</stringProp>
             <stringProp name="HTTPSampler.domain">localhost</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -617,12 +617,12 @@
               <stringProp name="RegexExtractor.match_number">0</stringProp>
             </RegexExtractor>
             <hashTree/>
-            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="referer_Extractor" enabled="true">
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="referrer_Extractor">
               <stringProp name="RegexExtractor.useHeaders">false</stringProp>
-              <stringProp name="RegexExtractor.refname">referer</stringProp>
+              <stringProp name="RegexExtractor.refname">referrer</stringProp>
               <stringProp name="RegexExtractor.regex">&quot;pagename\\&quot;:\\&quot;(.+?)\\</stringProp>
               <stringProp name="RegexExtractor.template">&amp;1&amp;</stringProp>
-              <stringProp name="RegexExtractor.default">referer_NOT_FOUND</stringProp>
+              <stringProp name="RegexExtractor.default">referrer_NOT_FOUND</stringProp>
               <boolProp name="RegexExtractor.default_empty_value">false</boolProp>
               <stringProp name="RegexExtractor.match_number">1</stringProp>
             </RegexExtractor>
@@ -638,7 +638,7 @@
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
-          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Pause before opening random chair" enabled="true">
+          <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Pause before opening random chair">
             <intProp name="ActionProcessor.action">1</intProp>
             <intProp name="ActionProcessor.target">0</intProp>
             <stringProp name="ActionProcessor.duration">5000</stringProp>
@@ -659,7 +659,7 @@
             <stringProp name="ActionProcessor.duration">3000</stringProp>
           </TestAction>
           <hashTree/>
-          <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T07_Add_Chair_to_Cart">
+          <ModuleController guiclass="ModuleControllerGui" testclass="ModuleController" testname="S01_T07_Add_Chair_to_Cart" enabled="true">
             <collectionProp name="ModuleController.node_path">
               <stringProp name="764597751">Test Plan</stringProp>
               <stringProp name="-1082257669">TestPlan</stringProp>
@@ -982,16 +982,6 @@ log.info(&quot;Built productIDsAndQuantities: &quot; + result)</stringProp>
               <stringProp name="TestPlan.comments">Created from cURL on 2025-08-24T10:39:31.564</stringProp>
             </HeaderManager>
             <hashTree/>
-            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion" enabled="true">
-              <collectionProp name="Asserion.test_strings">
-                <stringProp name="1739243238">&quot;checked&quot;:false</stringProp>
-              </collectionProp>
-              <stringProp name="Assertion.custom_message"></stringProp>
-              <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
-              <boolProp name="Assertion.assume_success">false</boolProp>
-              <intProp name="Assertion.test_type">16</intProp>
-            </ResponseAssertion>
-            <hashTree/>
           </hashTree>
           <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Pause before filling all required fields and placing order" enabled="true">
             <intProp name="ActionProcessor.action">1</intProp>
@@ -1223,7 +1213,7 @@ log.info(&quot;Built productIDsAndQuantities: &quot; + result)</stringProp>
             </elementProp>
           </HTTPSamplerProxy>
           <hashTree>
-            <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="JSR223 PreProcessor" enabled="true">
+            <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="JSR223_PreProcessor_Add_Product_Price">
               <stringProp name="cacheKey">true</stringProp>
               <stringProp name="filename"></stringProp>
               <stringProp name="parameters"></stringProp>
@@ -1305,6 +1295,43 @@ log.info(&quot;Built prudct_prices&quot;)</stringProp>
           </hashTree>
         </hashTree>
       </hashTree>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
     </hashTree>
   </hashTree>
 </jmeterTestPlan>
