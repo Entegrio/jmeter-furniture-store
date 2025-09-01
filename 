@@ -1,0 +1,47 @@
+[33mcommit 2ee339e3513afa66dfe6c633f9c2071cffe81b20[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Mon Sep 1 16:54:35 2025 +0300
+
+    Delete endurance jtl
+
+[33mcommit def6a9fd767a73e72c31d852cc3c1a2eb2d0643a[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Tue Aug 26 13:51:07 2025 +0300
+
+    fixed S01_10-11 by changing the BillingAddresses.csv, and conducted CT, ET, RTT tests
+    
+    Created first version of the JMeter Report. Add additional RTT
+    
+    Finish Performance Testing Report
+    
+    Delete 10gb of PerfMon counters data of CP, RTT, and ET
+
+[33mcommit aaa32f8282c908aa1a43c2f5b899d464265540fe[m
+Author: Maksym Muntianu <39629593+Entegrio@users.noreply.github.com>
+Date:   Sun Aug 24 23:22:11 2025 +0300
+
+    Create README.md
+
+[33mcommit f42b0f454b6df882ec452f04dfff794b83e74375[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Mon Aug 25 20:55:06 2025 +0300
+
+    Finished TestPlan.jmx; created Run_CapacityTest.bat
+
+[33mcommit 21e69a2d874b75cff45057022130e66833f030a5[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Sun Aug 24 23:18:58 2025 +0300
+
+    fix: cleanup HeaderManagers and Web Server part of requests
+
+[33mcommit 741b5976fb22e9dc09c77b87dde20299ce8eae36[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Sun Aug 24 20:54:56 2025 +0300
+
+    add the project's scheme
+
+[33mcommit e16dd833fbf3892db1d12b355e0097f0c80fe29d[m
+Author: MaksymMuntianu <ekpyrosis180@gmail.com>
+Date:   Sun Aug 24 20:42:44 2025 +0300
+
+    Initial commit with Test Plan v1.0
