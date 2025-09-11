@@ -1,5 +1,6 @@
 ##Report
-The report stored in ![Performance_Testing_Report.docx](Performance_Testing_Report.docx)
+
+The report: ![Performance_Testing_Report.docx](Performance_Testing_Report.docx)
 
 ##Practical Task
 
